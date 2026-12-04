@@ -1,0 +1,21 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Intermediate processed datasets (rebuilt via ml/run_pipeline.py)
+ml/data/processed/
+data/processed/
+
+# Environment & IDE files
+.env
+.env.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
