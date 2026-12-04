@@ -1,0 +1,173 @@
+{
+  "model_version": "xgb-risk-v1.1.0",
+  "trained_at": "2026-12-03T07:53:19.058178+00:00",
+  "data_source": "synthetic_demo_data",
+  "is_synthetic": true,
+  "splits": {
+    "train": {
+      "start": "2026-06-02",
+      "end": "2026-09-29",
+      "rows": 1200,
+      "positive_rate": 0.2058
+    },
+    "validation": {
+      "start": "2026-09-30",
+      "end": "2026-10-29",
+      "rows": 300,
+      "positive_rate": 0.19
+    },
+    "test": {
+      "start": "2026-10-30",
+      "end": "2026-11-27",
+      "rows": 290,
+      "positive_rate": 0.1586
+    }
+  },
+  "best_params": {
+    "primary": {
+      "max_depth": 2,
+      "learning_rate": 0.06,
+      "min_child_weight": 3,
+      "colsample_bytree": 0.75,
+      "reg_lambda": 1.0,
+      "scale_pos_weight": 1.0,
+      "best_iteration": 101
+    },
+    "submodels": {
+      "target_rejection": {
+        "max_depth": 3,
+        "learning_rate": 0.06,
+        "min_child_weight": 3,
+        "colsample_bytree": 1.0,
+        "reg_lambda": 1.0,
+        "scale_pos_weight": 1.0,
+        "best_iteration": 18
+      },
+      "target_spoilage": {
+        "max_depth": 3,
+        "learning_rate": 0.06,
+        "min_child_weight": 3,
+        "colsample_bytree": 0.75,
+        "reg_lambda": 1.0,
+        "scale_pos_weight": 1.0,
+        "best_iteration": 42
+      },
+      "target_spillage": {
+        "max_depth": 2,
+        "learning_rate": 0.03,
+        "min_child_weight": 3,
+        "colsample_bytree": 0.75,
+        "reg_lambda": 1.0,
+        "scale_pos_weight": 1.0,
+        "best_iteration": 85
+      }
+    }
+  },
+  "calibration": {
+    "primary_platt_params": {
+      "a": 1.452379,
+      "b": 0.657671
+    },
+    "decision_thresholds": {
+      "target_high_loss": 0.2,
+      "target_rejection": 0.25,
+      "target_spoilage": 0.15,
+      "target_spillage": 0.18
+    }
+  },
+  "validation_metrics": {
+    "heuristic_baseline": {
+      "roc_auc": 0.6072,
+      "pr_auc": 0.2408,
+      "f1": 0.0,
+      "brier_score": 0.1533,
+      "precision_at_top_20pct": 0.2833
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7573,
+      "pr_auc": 0.4471,
+      "f1": 0.439,
+      "brier_score": 0.2005,
+      "precision_at_top_20pct": 0.4833
+    },
+    "xgboost_uncalibrated": {
+      "roc_auc": 0.7718,
+      "pr_auc": 0.5593,
+      "f1": 0.2687,
+      "brier_score": 0.1245,
+      "precision_at_top_20pct": 0.45
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.7718,
+      "pr_auc": 0.5593,
+      "f1": 0.529,
+      "brier_score": 0.1204,
+      "precision_at_top_20pct": 0.45
+    }
+  },
+  "test_metrics": {
+    "heuristic_baseline": {
+      "roc_auc": 0.6421,
+      "pr_auc": 0.253,
+      "f1": 0.0,
+      "brier_score": 0.1293,
+      "precision_at_top_20pct": 0.2241
+    },
+    "logistic_regression": {
+      "roc_auc": 0.7312,
+      "pr_auc": 0.3352,
+      "f1": 0.4286,
+      "brier_score": 0.192,
+      "precision_at_top_20pct": 0.431
+    },
+    "xgboost_uncalibrated": {
+      "roc_auc": 0.7187,
+      "pr_auc": 0.3395,
+      "f1": 0.1154,
+      "brier_score": 0.1222,
+      "precision_at_top_20pct": 0.3276
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.7187,
+      "pr_auc": 0.3395,
+      "f1": 0.4348,
+      "brier_score": 0.1236,
+      "precision_at_top_20pct": 0.3276
+    }
+  },
+  "submodel_test_metrics": {
+    "target_rejection": {
+      "roc_auc": 0.7765,
+      "pr_auc": 0.3122,
+      "f1": 0.46,
+      "brier_score": 0.1087,
+      "precision_at_top_20pct": 0.3793
+    },
+    "target_spoilage": {
+      "roc_auc": 0.7273,
+      "pr_auc": 0.202,
+      "f1": 0.0,
+      "brier_score": 0.0543,
+      "precision_at_top_20pct": 0.2069
+    },
+    "target_spillage": {
+      "roc_auc": 0.6462,
+      "pr_auc": 0.2966,
+      "f1": 0.3107,
+      "brier_score": 0.125,
+      "precision_at_top_20pct": 0.2586
+    }
+  },
+  "top_feature_importances": {
+    "rolling_7d_cooler_downtime_rate": 0.1756,
+    "rolling_7d_high_milk_temp_rate": 0.1086,
+    "rolling_7d_spoilage_rate": 0.0918,
+    "capacity_litres": 0.0853,
+    "expected_duration_mins": 0.0567,
+    "total_rainfall_mm": 0.0519,
+    "distance_km": 0.045,
+    "rolling_7d_avg_cooler_temp_c": 0.0407,
+    "rolling_7d_avg_delay_mins": 0.0394,
+    "rolling_7d_loss_rate": 0.034
+  }
+}

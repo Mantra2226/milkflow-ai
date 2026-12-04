@@ -1,0 +1,920 @@
+{
+  "as_of_date": "2026-11-27",
+  "model_version": "xgb-risk-v1.1.0",
+  "data_source": "synthetic_demo_data",
+  "is_synthetic": true,
+  "items": [
+    {
+      "risk_id": "RSK-RT-09-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-09",
+      "entity_name": "Kabaru Forest Edge",
+      "centre_id": "CTR-05",
+      "centre_name": "Kabaru Highland Point",
+      "date": "2026-11-27",
+      "risk_score": 75,
+      "risk_level": "High",
+      "predicted_probability": 0.7516,
+      "predicted_loss_types": [
+        "rejection",
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0042,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 1.0895,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.7 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "distance_km",
+          "shap_value": 0.2606,
+          "direction": "increases_risk",
+          "summary": "Longer route distance (41.0 km) increases transit exposure"
+        },
+        {
+          "feature": "rolling_7d_avg_cooler_temp_c",
+          "shap_value": 0.1573,
+          "direction": "increases_risk",
+          "summary": "7-day average cooler temperature is elevated at 7.1 C"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "INSULATED_TRANSIT_CHECK",
+          "priority": "high",
+          "action_text": "Ensure insulated milk cans and shaded loading points are used across long-haul segments.",
+          "linked_driver": "distance_km"
+        },
+        {
+          "action_code": "CALIBRATE_CHILLER",
+          "priority": "high",
+          "action_text": "Verify chiller thermostat calibration and check refrigerant levels to hold milk below 5 C.",
+          "linked_driver": "rolling_7d_avg_cooler_temp_c"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-05-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-05",
+      "entity_name": "Kabaru Highland Point",
+      "centre_id": "CTR-05",
+      "centre_name": "Kabaru Highland Point",
+      "date": "2026-11-27",
+      "risk_score": 75,
+      "risk_level": "High",
+      "predicted_probability": 0.7516,
+      "predicted_loss_types": [
+        "rejection",
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0042,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 1.0895,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.7 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "distance_km",
+          "shap_value": 0.2606,
+          "direction": "increases_risk",
+          "summary": "Longer route distance (41.0 km) increases transit exposure"
+        },
+        {
+          "feature": "rolling_7d_avg_cooler_temp_c",
+          "shap_value": 0.1573,
+          "direction": "increases_risk",
+          "summary": "7-day average cooler temperature is elevated at 7.1 C"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "INSULATED_TRANSIT_CHECK",
+          "priority": "high",
+          "action_text": "Ensure insulated milk cans and shaded loading points are used across long-haul segments.",
+          "linked_driver": "distance_km"
+        },
+        {
+          "action_code": "CALIBRATE_CHILLER",
+          "priority": "high",
+          "action_text": "Verify chiller thermostat calibration and check refrigerant levels to hold milk below 5 C.",
+          "linked_driver": "rolling_7d_avg_cooler_temp_c"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-04-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-04",
+      "entity_name": "Mweiga Highland Spur",
+      "centre_id": "CTR-02",
+      "centre_name": "Mweiga Chilling Hub",
+      "date": "2026-11-27",
+      "risk_score": 71,
+      "risk_level": "High",
+      "predicted_probability": 0.7059,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0629,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 1.0918,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.6 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_avg_delay_mins",
+          "shap_value": 0.3229,
+          "direction": "increases_risk",
+          "summary": "Route delivery delays averaged 17 mins over the past 7 days"
+        },
+        {
+          "feature": "distance_km",
+          "shap_value": 0.1941,
+          "direction": "increases_risk",
+          "summary": "Longer route distance (38.5 km) increases transit exposure"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "REVIEW_DISPATCH",
+          "priority": "high",
+          "action_text": "Advance morning dispatch timing and audit bottleneck stops along the route.",
+          "linked_driver": "rolling_7d_avg_delay_mins"
+        },
+        {
+          "action_code": "INSULATED_TRANSIT_CHECK",
+          "priority": "high",
+          "action_text": "Ensure insulated milk cans and shaded loading points are used across long-haul segments.",
+          "linked_driver": "distance_km"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-10-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-10",
+      "entity_name": "Gakawa Ridge Express",
+      "centre_id": "CTR-06",
+      "centre_name": "Gakawa Satellite Bulking",
+      "date": "2026-11-27",
+      "risk_score": 69,
+      "risk_level": "High",
+      "predicted_probability": 0.6896,
+      "predicted_loss_types": [
+        "rejection",
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0825,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.9371,
+          "direction": "increases_risk",
+          "summary": "Rainfall (15.5 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_high_milk_temp_rate",
+          "shap_value": 0.3216,
+          "direction": "increases_risk",
+          "summary": "7-day warm milk reception rate (>13 C) is 38.2%"
+        },
+        {
+          "feature": "rolling_7d_avg_cooler_temp_c",
+          "shap_value": 0.1582,
+          "direction": "increases_risk",
+          "summary": "7-day average cooler temperature is elevated at 9.3 C"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "PRE_CHILL_TEMP_CONTROL",
+          "priority": "high",
+          "action_text": "Enforce shaded collection waiting points and faster dispatch for warm-milk deliveries.",
+          "linked_driver": "rolling_7d_high_milk_temp_rate"
+        },
+        {
+          "action_code": "CALIBRATE_CHILLER",
+          "priority": "high",
+          "action_text": "Verify chiller thermostat calibration and check refrigerant levels to hold milk below 5 C.",
+          "linked_driver": "rolling_7d_avg_cooler_temp_c"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-06-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-06",
+      "entity_name": "Gakawa Satellite Bulking",
+      "centre_id": "CTR-06",
+      "centre_name": "Gakawa Satellite Bulking",
+      "date": "2026-11-27",
+      "risk_score": 69,
+      "risk_level": "High",
+      "predicted_probability": 0.6896,
+      "predicted_loss_types": [
+        "rejection",
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0825,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.9371,
+          "direction": "increases_risk",
+          "summary": "Rainfall (15.5 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_high_milk_temp_rate",
+          "shap_value": 0.3216,
+          "direction": "increases_risk",
+          "summary": "7-day warm milk reception rate (>13 C) is 38.2%"
+        },
+        {
+          "feature": "rolling_7d_avg_cooler_temp_c",
+          "shap_value": 0.1582,
+          "direction": "increases_risk",
+          "summary": "7-day average cooler temperature is elevated at 9.3 C"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "PRE_CHILL_TEMP_CONTROL",
+          "priority": "high",
+          "action_text": "Enforce shaded collection waiting points and faster dispatch for warm-milk deliveries.",
+          "linked_driver": "rolling_7d_high_milk_temp_rate"
+        },
+        {
+          "action_code": "CALIBRATE_CHILLER",
+          "priority": "high",
+          "action_text": "Verify chiller thermostat calibration and check refrigerant levels to hold milk below 5 C.",
+          "linked_driver": "rolling_7d_avg_cooler_temp_c"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-08-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-08",
+      "entity_name": "Lusoi Murram Route",
+      "centre_id": "CTR-04",
+      "centre_name": "Chaka Valley Depot",
+      "date": "2026-11-27",
+      "risk_score": 69,
+      "risk_level": "High",
+      "predicted_probability": 0.6866,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": true,
+      "anomaly_score": -0.0929,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.9995,
+          "direction": "increases_risk",
+          "summary": "Rainfall (13.5 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_avg_delay_mins",
+          "shap_value": 0.3495,
+          "direction": "increases_risk",
+          "summary": "Route delivery delays averaged 39 mins over the past 7 days"
+        },
+        {
+          "feature": "distance_km",
+          "shap_value": 0.1707,
+          "direction": "increases_risk",
+          "summary": "Longer route distance (34.0 km) increases transit exposure"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "REVIEW_DISPATCH",
+          "priority": "high",
+          "action_text": "Advance morning dispatch timing and audit bottleneck stops along the route.",
+          "linked_driver": "rolling_7d_avg_delay_mins"
+        },
+        {
+          "action_code": "INSULATED_TRANSIT_CHECK",
+          "priority": "high",
+          "action_text": "Ensure insulated milk cans and shaded loading points are used across long-haul segments.",
+          "linked_driver": "distance_km"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-02-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-02",
+      "entity_name": "Mweiga Chilling Hub",
+      "centre_id": "CTR-02",
+      "centre_name": "Mweiga Chilling Hub",
+      "date": "2026-11-27",
+      "risk_score": 58,
+      "risk_level": "High",
+      "predicted_probability": 0.5775,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.0629,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.9564,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.4 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_high_milk_temp_rate",
+          "shap_value": 0.1066,
+          "direction": "increases_risk",
+          "summary": "7-day warm milk reception rate (>13 C) is 21.7%"
+        },
+        {
+          "feature": "rolling_7d_avg_delay_mins",
+          "shap_value": 0.0851,
+          "direction": "increases_risk",
+          "summary": "Route delivery delays averaged 11 mins over the past 7 days"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "high",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "PRE_CHILL_TEMP_CONTROL",
+          "priority": "high",
+          "action_text": "Enforce shaded collection waiting points and faster dispatch for warm-milk deliveries.",
+          "linked_driver": "rolling_7d_high_milk_temp_rate"
+        },
+        {
+          "action_code": "REVIEW_DISPATCH",
+          "priority": "high",
+          "action_text": "Advance morning dispatch timing and audit bottleneck stops along the route.",
+          "linked_driver": "rolling_7d_avg_delay_mins"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-04-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-04",
+      "entity_name": "Chaka Valley Depot",
+      "centre_id": "CTR-04",
+      "centre_name": "Chaka Valley Depot",
+      "date": "2026-11-27",
+      "risk_score": 51,
+      "risk_level": "Medium",
+      "predicted_probability": 0.5069,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": true,
+      "anomaly_score": -0.0929,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.8654,
+          "direction": "increases_risk",
+          "summary": "Rainfall (13.8 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_avg_delay_mins",
+          "shap_value": 0.0852,
+          "direction": "increases_risk",
+          "summary": "Route delivery delays averaged 22 mins over the past 7 days"
+        },
+        {
+          "feature": "rolling_7d_spillage_rate",
+          "shap_value": 0.0612,
+          "direction": "increases_risk",
+          "summary": "Recent 7-day spillage event rate is 3.6%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "REVIEW_DISPATCH",
+          "priority": "medium",
+          "action_text": "Advance morning dispatch timing and audit bottleneck stops along the route.",
+          "linked_driver": "rolling_7d_avg_delay_mins"
+        },
+        {
+          "action_code": "LOADING_HANDLING_CHECK",
+          "priority": "medium",
+          "action_text": "Inspect milk can lids, rubber gaskets, and vehicle tie-down racks to curb transit spillage.",
+          "linked_driver": "rolling_7d_spillage_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-03-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-03",
+      "entity_name": "Mweiga Central Loop",
+      "centre_id": "CTR-02",
+      "centre_name": "Mweiga Chilling Hub",
+      "date": "2026-11-27",
+      "risk_score": 30,
+      "risk_level": "Medium",
+      "predicted_probability": 0.2962,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1061,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.8328,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.3 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_high_milk_temp_rate",
+          "shap_value": 0.1128,
+          "direction": "increases_risk",
+          "summary": "7-day warm milk reception rate (>13 C) is 21.5%"
+        },
+        {
+          "feature": "volume_ratio_7d_vs_30d",
+          "shap_value": 0.041,
+          "direction": "increases_risk",
+          "summary": "7-day collection volume is 1.01x the 30-day baseline"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "PRE_CHILL_TEMP_CONTROL",
+          "priority": "medium",
+          "action_text": "Enforce shaded collection waiting points and faster dispatch for warm-milk deliveries.",
+          "linked_driver": "rolling_7d_high_milk_temp_rate"
+        },
+        {
+          "action_code": "CAPACITY_CHECK",
+          "priority": "low",
+          "action_text": "Confirm tanker and chilling tank headroom ahead of elevated daily collection volumes.",
+          "linked_driver": "volume_ratio_7d_vs_30d"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-06-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-06",
+      "entity_name": "Burguret River Run",
+      "centre_id": "CTR-03",
+      "centre_name": "Narumoru Ridge Station",
+      "date": "2026-11-27",
+      "risk_score": 28,
+      "risk_level": "Medium",
+      "predicted_probability": 0.2831,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1907,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.9,
+          "direction": "increases_risk",
+          "summary": "Rainfall (15.1 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0572,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 1.4%"
+        },
+        {
+          "feature": "rolling_7d_alcohol_fail_rate",
+          "shap_value": 0.0471,
+          "direction": "increases_risk",
+          "summary": "7-day alcohol quality test failure rate is 6.3%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        },
+        {
+          "action_code": "FARMER_HYGIENE_OUTREACH",
+          "priority": "high",
+          "action_text": "Conduct targeted farmer milk-handling hygiene refresher and pre-bulking alcohol screening.",
+          "linked_driver": "rolling_7d_alcohol_fail_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-02-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-02",
+      "entity_name": "Nanyuki Border Track",
+      "centre_id": "CTR-01",
+      "centre_name": "Kieni North Dairy Centre",
+      "date": "2026-11-27",
+      "risk_score": 24,
+      "risk_level": "Low",
+      "predicted_probability": 0.24,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1385,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.7138,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.4 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_alcohol_fail_rate",
+          "shap_value": 0.0654,
+          "direction": "increases_risk",
+          "summary": "7-day alcohol quality test failure rate is 0.6%"
+        },
+        {
+          "feature": "rolling_14d_repeat_fault_farmer_share",
+          "shap_value": 0.0581,
+          "direction": "increases_risk",
+          "summary": "31.9% of active suppliers had repeat quality flags in the prior 14 days"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "FARMER_HYGIENE_OUTREACH",
+          "priority": "high",
+          "action_text": "Conduct targeted farmer milk-handling hygiene refresher and pre-bulking alcohol screening.",
+          "linked_driver": "rolling_7d_alcohol_fail_rate"
+        },
+        {
+          "action_code": "TARGETED_FARMER_EXTENSION",
+          "priority": "high",
+          "action_text": "Follow up with repeat-incident suppliers on milking hygiene, clean cans, and cooling practices.",
+          "linked_driver": "rolling_14d_repeat_fault_farmer_share"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-03-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-03",
+      "entity_name": "Narumoru Ridge Station",
+      "centre_id": "CTR-03",
+      "centre_name": "Narumoru Ridge Station",
+      "date": "2026-11-27",
+      "risk_score": 23,
+      "risk_level": "Low",
+      "predicted_probability": 0.2313,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1193,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.7988,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.8 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0504,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 1.0%"
+        },
+        {
+          "feature": "rolling_14d_loss_rate",
+          "shap_value": 0.038,
+          "direction": "increases_risk",
+          "summary": "14-day historical loss rate is 1.0%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        },
+        {
+          "action_code": "ROUTINE_SUPERVISION",
+          "priority": "low",
+          "action_text": "Maintain standard pre-collection temperature, hygiene, and dispatch checks.",
+          "linked_driver": "rolling_14d_loss_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-CTR-01-20261127",
+      "entity_type": "centre",
+      "entity_id": "CTR-01",
+      "entity_name": "Kieni North Dairy Centre",
+      "centre_id": "CTR-01",
+      "centre_name": "Kieni North Dairy Centre",
+      "date": "2026-11-27",
+      "risk_score": 20,
+      "risk_level": "Low",
+      "predicted_probability": 0.1966,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1385,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.7151,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.6 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0536,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 4.5%"
+        },
+        {
+          "feature": "rolling_7d_alcohol_fail_rate",
+          "shap_value": 0.0504,
+          "direction": "increases_risk",
+          "summary": "7-day alcohol quality test failure rate is 0.3%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        },
+        {
+          "action_code": "FARMER_HYGIENE_OUTREACH",
+          "priority": "high",
+          "action_text": "Conduct targeted farmer milk-handling hygiene refresher and pre-bulking alcohol screening.",
+          "linked_driver": "rolling_7d_alcohol_fail_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-01-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-01",
+      "entity_name": "Kieni North Feeder",
+      "centre_id": "CTR-01",
+      "centre_name": "Kieni North Dairy Centre",
+      "date": "2026-11-27",
+      "risk_score": 12,
+      "risk_level": "Low",
+      "predicted_probability": 0.1178,
+      "predicted_loss_types": [],
+      "is_anomaly": false,
+      "anomaly_score": 0.1853,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.716,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.6 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0792,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 3.4%"
+        },
+        {
+          "feature": "rolling_7d_loss_rate",
+          "shap_value": 0.0428,
+          "direction": "increases_risk",
+          "summary": "7-day historical loss rate is 1.7%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        },
+        {
+          "action_code": "ROUTINE_SUPERVISION",
+          "priority": "low",
+          "action_text": "Maintain standard pre-collection temperature, hygiene, and dispatch checks.",
+          "linked_driver": "rolling_7d_loss_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-05-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-05",
+      "entity_name": "Narumoru Plains",
+      "centre_id": "CTR-03",
+      "centre_name": "Narumoru Ridge Station",
+      "date": "2026-11-27",
+      "risk_score": 11,
+      "risk_level": "Low",
+      "predicted_probability": 0.1149,
+      "predicted_loss_types": [
+        "spillage"
+      ],
+      "is_anomaly": false,
+      "anomaly_score": 0.1193,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.7029,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.5 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_14d_loss_rate",
+          "shap_value": 0.0497,
+          "direction": "increases_risk",
+          "summary": "14-day historical loss rate is 0.5%"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0439,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 0.6%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ROUTINE_SUPERVISION",
+          "priority": "low",
+          "action_text": "Maintain standard pre-collection temperature, hygiene, and dispatch checks.",
+          "linked_driver": "rolling_14d_loss_rate"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        }
+      ]
+    },
+    {
+      "risk_id": "RSK-RT-07-20261127",
+      "entity_type": "route",
+      "entity_id": "RT-07",
+      "entity_name": "Chaka Agro Corridor",
+      "centre_id": "CTR-04",
+      "centre_name": "Chaka Valley Depot",
+      "date": "2026-11-27",
+      "risk_score": 6,
+      "risk_level": "Low",
+      "predicted_probability": 0.0588,
+      "predicted_loss_types": [],
+      "is_anomaly": false,
+      "anomaly_score": 0.0594,
+      "drivers": [
+        {
+          "feature": "total_rainfall_mm",
+          "shap_value": 0.7185,
+          "direction": "increases_risk",
+          "summary": "Rainfall (14.2 mm) increases route delay and handling spillage risk"
+        },
+        {
+          "feature": "rolling_7d_low_lactometer_rate",
+          "shap_value": 0.0265,
+          "direction": "increases_risk",
+          "summary": "7-day abnormal lactometer reading rate is 0.5%"
+        },
+        {
+          "feature": "rolling_7d_spillage_rate",
+          "shap_value": 0.0223,
+          "direction": "increases_risk",
+          "summary": "Recent 7-day spillage event rate is 2.1%"
+        }
+      ],
+      "recommended_actions": [
+        {
+          "action_code": "WET_WEATHER_CONTINGENCY",
+          "priority": "medium",
+          "action_text": "Deploy protective tarpaulins and allow extra buffer time on murram road segments.",
+          "linked_driver": "total_rainfall_mm"
+        },
+        {
+          "action_code": "ADULTERATION_LACTOMETER_CHECK",
+          "priority": "high",
+          "action_text": "Run targeted lactometer spot-checks at farm collection points and verify calibration.",
+          "linked_driver": "rolling_7d_low_lactometer_rate"
+        },
+        {
+          "action_code": "LOADING_HANDLING_CHECK",
+          "priority": "medium",
+          "action_text": "Inspect milk can lids, rubber gaskets, and vehicle tie-down racks to curb transit spillage.",
+          "linked_driver": "rolling_7d_spillage_rate"
+        }
+      ]
+    }
+  ]
+}

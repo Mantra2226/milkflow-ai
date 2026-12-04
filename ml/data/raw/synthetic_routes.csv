@@ -1,0 +1,11 @@
+route_id,route_name,centre_id,distance_km,expected_duration_mins,is_synthetic,data_source
+RT-01,Kieni North Feeder,CTR-01,11.5,30,True,synthetic_demo_data
+RT-02,Nanyuki Border Track,CTR-01,24.0,62,True,synthetic_demo_data
+RT-03,Mweiga Central Loop,CTR-02,14.0,36,True,synthetic_demo_data
+RT-04,Mweiga Highland Spur,CTR-02,38.5,102,True,synthetic_demo_data
+RT-05,Narumoru Plains,CTR-03,16.5,42,True,synthetic_demo_data
+RT-06,Burguret River Run,CTR-03,28.0,74,True,synthetic_demo_data
+RT-07,Chaka Agro Corridor,CTR-04,12.0,32,True,synthetic_demo_data
+RT-08,Lusoi Murram Route,CTR-04,34.0,92,True,synthetic_demo_data
+RT-09,Kabaru Forest Edge,CTR-05,41.0,112,True,synthetic_demo_data
+RT-10,Gakawa Ridge Express,CTR-06,21.5,58,True,synthetic_demo_data

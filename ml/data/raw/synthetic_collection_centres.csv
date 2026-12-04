@@ -1,0 +1,7 @@
+centre_id,centre_name,location_label,capacity_litres,cooler_installed,is_synthetic,data_source
+CTR-01,Kieni North Dairy Centre,Kieni East - Zone A,2800.0,True,True,synthetic_demo_data
+CTR-02,Mweiga Chilling Hub,Kieni West - Zone B,3200.0,True,True,synthetic_demo_data
+CTR-03,Narumoru Ridge Station,Narumoru - Zone C,2400.0,True,True,synthetic_demo_data
+CTR-04,Chaka Valley Depot,Kieni South - Zone D,2000.0,True,True,synthetic_demo_data
+CTR-05,Kabaru Highland Point,Kieni East - Zone E,1600.0,True,True,synthetic_demo_data
+CTR-06,Gakawa Satellite Bulking,Kieni East - Zone F,950.0,False,True,synthetic_demo_data
